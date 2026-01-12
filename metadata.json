@@ -1,0 +1,8 @@
+{
+  "name": "BD GURU LMS",
+  "description": "A comprehensive Learning Management System for Franchise Directors, Admins, Site Engineers, and Marketing Executives, featuring specialized training modules and an AI Guru Assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BD GURU - Professional LMS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: '#E47707',
+            },
+            backgroundImage: {
+              'brand-gradient': 'radial-gradient(circle at center, #FFFFFF 0%, #E47707 70%, #E47707 100%)',
+            },
+            animation: {
+              'confetti-fall': 'confetti-fall 4s ease-in-out infinite',
+              'bounce-gentle': 'bounce-gentle 2s ease-in-out infinite',
+            },
+            keyframes: {
+              'confetti-fall': {
+                '0%': { transform: 'translateY(-10vh) rotate(0deg)', opacity: '1' },
+                '100%': { transform: 'translateY(110vh) rotate(720deg)', opacity: '0' },
+              },
+              'bounce-gentle': {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-20px)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        font-family: "Times New Roman", Times, serif;
+        color: white;
+        background-color: #E47707;
+        overflow-x: hidden;
+      }
+      /* Ensure all elements inherit the font */
+      * {
+        font-family: "Times New Roman", Times, serif !important;
+      }
+      ::-webkit-scrollbar {
+        width: 10px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #E47707;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: white;
+        border-radius: 5px;
+        border: 2px solid #E47707;
+      }
+      .confetti {
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        background-color: white;
+        opacity: 0.8;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.35.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-brand text-white selection:bg-white selection:text-brand">
+    <div id="root"></div>
+  </body>
+</html>
